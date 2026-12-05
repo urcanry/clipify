@@ -1671,5 +1671,53 @@
     "fingerprint": "360ee9b8d526bea1",
     "status": "failed",
     "processed_at": "2026-12-02T14:57:49.024707"
+  },
+  "CgnFY17jZiQ": {
+    "title": "RRaenee | Hastanelik Olana Kadar Hindistan Sokak Yemeklerini Denemek | Tepki | @AlperRENDE",
+    "channel": "Craftest",
+    "detected_at": "2026-12-05T23:48:57.145589",
+    "fingerprint": "c31303808e4cce90",
+    "status": "failed",
+    "processed_at": "2026-12-05T23:48:58.942051"
+  },
+  "2A8pSAWaPTc": {
+    "title": "RRaenee | Canlı Yayında Yaşanmış Korkunç Olaylar | Tepki | @ilgincdimi",
+    "channel": "Craftest",
+    "detected_at": "2026-12-05T23:48:57.145657",
+    "fingerprint": "3316a3f2a3f609dd",
+    "status": "failed",
+    "processed_at": "2026-12-05T23:49:00.241479"
+  },
+  "UmX85klPfvc": {
+    "title": "Hindistan Sokak Yemeklerine Tepki! (@AlperRENDE) | RRaenee",
+    "channel": "cFyt",
+    "detected_at": "2026-12-05T23:48:57.294273",
+    "fingerprint": "5a45a668d2c64dd9",
+    "status": "failed",
+    "processed_at": "2026-12-05T23:49:01.412481"
+  },
+  "QQ-gfKu1274": {
+    "title": "Canlı Yayında Yaşanmış Korkunç Olaylara Tepki! (@ilgincdimi) | RRaenee",
+    "channel": "cFyt",
+    "detected_at": "2026-12-05T23:48:57.294336",
+    "fingerprint": "5b0767506fb7ecac",
+    "status": "failed",
+    "processed_at": "2026-12-05T23:49:02.755266"
+  },
+  "l3dZODdUVPc": {
+    "title": "RRaenee | Hindistan Sokak Yemeklerini Denemek Tepki! @AlperRENDE",
+    "channel": "2kan",
+    "detected_at": "2026-12-05T23:48:57.609253",
+    "fingerprint": "1ad2b34b1eb51365",
+    "status": "failed",
+    "processed_at": "2026-12-05T23:49:03.927586"
+  },
+  "LDVnubddMus": {
+    "title": "RRaenee | Canlı Yayında Yaşanmış Korkunç Olaylar Tepki! @ilgincdimi",
+    "channel": "2kan",
+    "detected_at": "2026-12-05T23:48:57.609298",
+    "fingerprint": "3316a3f2a3f609dd",
+    "status": "duplicate_skipped",
+    "duplicate_of": "2A8pSAWaPTc"
   }
 }
