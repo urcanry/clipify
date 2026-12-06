@@ -1719,5 +1719,29 @@
     "fingerprint": "3316a3f2a3f609dd",
     "status": "duplicate_skipped",
     "duplicate_of": "2A8pSAWaPTc"
+  },
+  "kqSwoU0VVys": {
+    "title": "RRaenee | Tuğkan abiyi beklerim burda",
+    "channel": "2kan",
+    "detected_at": "2026-12-06T15:12:19.660730",
+    "fingerprint": "ccaf36b5c9216711",
+    "status": "failed",
+    "processed_at": "2026-12-06T15:12:20.949936"
+  },
+  "gymf1iitwGQ": {
+    "title": "RRaenee | Kendimi çok zor tutuyorum",
+    "channel": "2kan",
+    "detected_at": "2026-12-06T15:12:19.660790",
+    "fingerprint": "b686e6c0f1a039dd",
+    "status": "failed",
+    "processed_at": "2026-12-06T15:12:22.179185"
+  },
+  "pO1xuOfOnYM": {
+    "title": "RRaenee | Ama harbiden küfürü hak ediyor",
+    "channel": "2kan",
+    "detected_at": "2026-12-06T15:12:19.660833",
+    "fingerprint": "064d5e4c7101ffaf",
+    "status": "failed",
+    "processed_at": "2026-12-06T15:12:24.687133"
   }
 }
