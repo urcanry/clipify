@@ -1751,5 +1751,13 @@
     "fingerprint": "1a5868bb72cf71a1",
     "status": "failed",
     "processed_at": "2026-12-06T23:54:54.829834"
+  },
+  "qH3nz69cSvw": {
+    "title": "RRaenee | Kulağıma fısıldıyor ya",
+    "channel": "2kan",
+    "detected_at": "2026-12-08T23:03:57.868481",
+    "fingerprint": "fde5c62b4d8fea5f",
+    "status": "failed",
+    "processed_at": "2026-12-08T23:03:59.087964"
   }
 }
