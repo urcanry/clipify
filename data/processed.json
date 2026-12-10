@@ -1759,5 +1759,13 @@
     "fingerprint": "fde5c62b4d8fea5f",
     "status": "failed",
     "processed_at": "2026-12-08T23:03:59.087964"
+  },
+  "2_5pVFzoKWc": {
+    "title": "DÜNYANIN EN GICIK OYUNU",
+    "channel": "Craftest",
+    "detected_at": "2026-12-10T21:57:28.829595",
+    "fingerprint": "199f1f99cf96ac3f",
+    "status": "failed",
+    "processed_at": "2026-12-10T21:57:31.971221"
   }
 }
