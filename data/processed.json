@@ -1767,5 +1767,29 @@
     "fingerprint": "199f1f99cf96ac3f",
     "status": "failed",
     "processed_at": "2026-12-10T21:57:31.971221"
+  },
+  "K77MfbYhr7M": {
+    "title": "RRaenee | REKORU HALA KIRILAMAYAN SOKAK SOYGUNU HİKAYESİ | Tepki | @bentropi ​",
+    "channel": "Craftest",
+    "detected_at": "2026-12-16T08:23:23.522647",
+    "fingerprint": "ef37d80790a94952",
+    "status": "failed",
+    "processed_at": "2026-12-16T08:23:25.540622"
+  },
+  "caey7VsN8nA": {
+    "title": "Büyük Sokak Soygununa Tepki! (@bentropi)  | RRaenee",
+    "channel": "cFyt",
+    "detected_at": "2026-12-16T08:23:23.677942",
+    "fingerprint": "0c80a51e85651da1",
+    "status": "failed",
+    "processed_at": "2026-12-16T08:23:26.641567"
+  },
+  "Sc_S1ob32_8": {
+    "title": "RRaenee | Rekoru Kırılamayan Sokak Soygunu Hikayesi Tepki! @bentropi",
+    "channel": "2kan",
+    "detected_at": "2026-12-16T08:23:24.028444",
+    "fingerprint": "e5e980faedc91eca",
+    "status": "failed",
+    "processed_at": "2026-12-16T08:23:27.684838"
   }
 }
