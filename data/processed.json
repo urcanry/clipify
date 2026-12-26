@@ -1799,5 +1799,21 @@
     "fingerprint": "10964e9b5fe725cd",
     "status": "failed",
     "processed_at": "2026-12-24T22:29:46.214298"
+  },
+  "bo-CnvFenYI": {
+    "title": "BU BENİM KOMŞUM | The Last Elevator",
+    "channel": "Craftest",
+    "detected_at": "2026-12-26T21:22:41.693414",
+    "fingerprint": "ee32ef805cfad4ab",
+    "status": "failed",
+    "processed_at": "2026-12-26T21:22:43.334085"
+  },
+  "fp6OXPPSIu4": {
+    "title": "RRaenee | Köyünün açığını buldum",
+    "channel": "2kan",
+    "detected_at": "2026-12-26T21:22:42.044628",
+    "fingerprint": "656bd56eb5583ac1",
+    "status": "failed",
+    "processed_at": "2026-12-26T21:22:44.640146"
   }
 }
